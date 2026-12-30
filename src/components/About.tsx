@@ -42,7 +42,7 @@ const About = () => {
             className="space-y-6"
           >
             <p className="text-lg text-muted-foreground leading-relaxed">
-              With <span className="text-foreground font-semibold">4+ years of professional experience</span> in Appian and enterprise automation, I've progressed from Associate Software Engineer to <span className="text-primary font-semibold">Technical Lead</span>, driven by a passion for building scalable solutions that create real business impact.
+              With <span className="text-foreground font-semibold">5+ years of professional experience</span> in Appian and enterprise automation, I've progressed from Associate Software Engineer to <span className="text-primary font-semibold">Technical Lead</span>, driven by a passion for building scalable solutions that create real business impact.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
               My expertise spans <span className="text-foreground font-semibold">Business Process Optimization</span>, Low-Code Digital Transformation, and AI-driven Appian solutions. I specialize in architecting enterprise systems that not only meet current needs but scale with organizational growth.

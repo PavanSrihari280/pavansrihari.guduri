@@ -8,7 +8,8 @@ import {
   Bot, 
   Clock, 
   Building2,
-  Boxes,
+  Cloud,
+  Award,
 } from "lucide-react";
 
 const Expertise = () => {
@@ -51,6 +52,18 @@ const Expertise = () => {
       title: "Enterprise Low-Code Architecture",
       description: "Scalable design patterns, best practices & governance",
       color: "from-rose-500 to-red-500",
+    },
+    {
+      icon: Cloud,
+      title: "Cloud Platforms & Tools",
+      description: "Amazon Web Services (AWS) & Microsoft Azure",
+      color: "from-sky-500 to-indigo-500",
+    },
+    {
+      icon: Award,
+      title: "Certification",
+      description: "Appian Certified Lead Developer",
+      color: "from-amber-500 to-orange-500",
     },
   ];
 

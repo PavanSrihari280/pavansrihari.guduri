@@ -61,7 +61,7 @@ const Hero = () => {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5, duration: 0.6 }}
             >
-              Driving enterprise transformation through Appian, low-code automation, BPM, and AI-powered solutions. 4+ years of experience delivering scalable, award-winning solutions across global enterprises.
+              Driving enterprise transformation through Appian, low-code automation, BPM, and AI-powered solutions. 5+ years of experience delivering scalable, award-winning solutions across global enterprises.
             </motion.p>
 
             <motion.div 
@@ -92,7 +92,7 @@ const Hero = () => {
               transition={{ delay: 0.7, duration: 0.6 }}
             >
               {[
-                { value: "4+", label: "Years Experience" },
+                { value: "5+", label: "Years Experience" },
                 { value: "4+", label: "Awards Won" },
                 { value: "10+", label: "Enterprise Projects" },
               ].map((stat, index) => (

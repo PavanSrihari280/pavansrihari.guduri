@@ -52,6 +52,28 @@ const Projects = () => {
       ],
       gradient: "from-orange-500 via-amber-500 to-yellow-500",
     },
+    {
+      title: "Document-Center Quote Extraction",
+      category: "Proof of Concept",
+      description: "Explored a document-center workflow for ingesting quote documents and extracting key information for downstream processing.",
+      outcomes: [
+        "Quote document ingestion",
+        "Key-field extraction",
+        "Structured data for review",
+      ],
+      gradient: "from-blue-500 via-cyan-500 to-teal-500",
+    },
+    {
+      title: "Appian Copilot & Pega Blueprint Prototype",
+      category: "Proof of Concept",
+      description: "Created a quick prototype exploring AI-assisted application design with Appian Copilot and Pega Blueprint.",
+      outcomes: [
+        "Rapid concept-to-prototype workflow",
+        "Explored AI-assisted design capabilities",
+        "Evaluated generated application blueprints",
+      ],
+      gradient: "from-violet-500 via-purple-500 to-fuchsia-500",
+    },
   ];
 
   return (

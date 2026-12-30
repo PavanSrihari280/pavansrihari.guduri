@@ -30,16 +30,23 @@ const Index = () => {
   }, [location.pathname, location.hash]);
 
   return (
-    <div className="min-h-screen bg-background">
-      <Navbar />
-      <Hero />
-      <About />
-      <Career />
-      <Expertise />
-      <Projects />
-      <Awards />
-      <Contact />
-      <Footer />
+    <div className="relative isolate min-h-screen bg-background">
+      <div className="ambient-background" aria-hidden="true">
+        <div className="ambient-orb ambient-orb-primary" />
+        <div className="ambient-orb ambient-orb-purple" />
+        <div className="ambient-orb ambient-orb-accent" />
+      </div>
+      <div className="relative z-10">
+        <Navbar />
+        <Hero />
+        <About />
+        <Career />
+        <Expertise />
+        <Projects />
+        <Awards />
+        <Contact />
+        <Footer />
+      </div>
     </div>
   );
 };
